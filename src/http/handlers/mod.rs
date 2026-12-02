@@ -1,0 +1,12 @@
+#[path = "dashboard_handler.rs"]
+pub mod dashboard;
+#[path = "passwords_handler.rs"]
+pub mod passwords;
+#[path = "registrations_handler.rs"]
+pub mod registrations;
+#[path = "sessions_handler.rs"]
+pub mod sessions;
+#[path = "users_handler.rs"]
+pub mod users;
+#[path = "welcome_handler.rs"]
+pub mod welcome;
