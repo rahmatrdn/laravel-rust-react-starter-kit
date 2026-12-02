@@ -2,6 +2,8 @@
 
 A full-stack starter kit built with **Laravel for Rust**, **Inertia.js v3**, **React 19**, **TypeScript**, **Tailwind CSS v4**, and **shadcn/ui**.
 
+<img width="1609" height="1062" alt="image" src="https://github.com/user-attachments/assets/01027d69-9bf0-4baa-b52d-567d38e89fb0" />
+
 ## Prerequisites
 
 - **Rust** `1.99+` (Edition 2024)
